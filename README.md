@@ -11,7 +11,7 @@ deployment. Three projects live, two deployed with public URLs.
 ### 🎓 Credentials
 
 - **GATE 2026 Qualified** — Computer Science & IT | Score: 366 | AIR: 25131
-- **B.Tech Computer Science Engineering** — Dr. B.C. Roy Engineering College | 2025 | CGPA: 7.84
+- **B.Tech Computer Science Engineering** — Dr. B.C. Roy Engineering College | CGPA: 7.84
 
 ---
 
